@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --color-wall: #c8cfd0;
+  --color-paper: #ffffff;
+  --color-room: #f2f5f5;
+  --color-ink: #20282b;
+  --color-ink-soft: #465257;
+  --color-floor: #8b9698;
+  --color-accent: #2f5d50;
+  --color-accent-deep: #234a3f;
+  --font-sans: var(--font-schibsted), sans-serif;
+  --shadow-frame: 0 18px 26px rgb(32 40 43 / 0.27);
+  --shadow-label: 0 3px 6px rgb(32 40 43 / 0.19);
+}
+
+@layer base {
+  html {
+    background: var(--color-wall);
+    color: var(--color-ink);
+    accent-color: var(--color-accent);
+    scrollbar-color: var(--color-ink) var(--color-wall);
+  }
+
+  ::selection {
+    background: var(--color-accent);
+    color: var(--color-paper);
+  }
+
+  a {
+    text-underline-offset: 0.2em;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-ink);
+    outline-offset: 4px;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html,
+  .wall {
+    scroll-behavior: smooth;
+  }
+
+  /* Each work is lit as the visitor walks up to it. */
+  @supports (animation-timeline: view(inline)) {
+    @media (width >= 64rem) {
+      .frame {
+        animation: light-up linear both;
+        animation-timeline: view(inline);
+        animation-range: entry 0% entry 90%;
+      }
+    }
+  }
+}
+
+@keyframes light-up {
+  from {
+    filter: brightness(0.62);
+    box-shadow: 0 4px 8px rgb(32 40 43 / 0.2);
+  }
+  to {
+    filter: brightness(1);
+    box-shadow: var(--shadow-frame);
+  }
+}
