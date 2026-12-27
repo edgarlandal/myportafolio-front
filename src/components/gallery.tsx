@@ -19,19 +19,19 @@ export function Gallery({ name, role, projects, locale, dictionary }: GalleryPro
       previousLabel={dictionary.previousProjects}
       nextLabel={dictionary.nextProjects}
     >
-      <div id="inicio" className="shrink-0 scroll-mt-28 lg:w-108 lg:pt-5">
+      <div id="home" className="shrink-0 scroll-mt-28 lg:w-108 lg:pt-5">
         <h1 className="text-[clamp(3.5rem,17vw,6rem)] leading-[0.95] font-bold tracking-[-0.04em] wrap-break-word">
           {name}
         </h1>
         <p className="mt-6 text-[1.75rem] lg:text-[2rem]">{role}</p>
         <a
-          href="#proyectos"
+          href="#projects"
           className="mt-8 inline-block rounded-[3px] bg-accent px-7 py-4 text-xl font-semibold text-paper transition-colors hover:bg-accent-deep"
         >
           {dictionary.walkTheRoom}
         </a>
       </div>
-      <section id="proyectos" aria-labelledby="titulo-proyectos" className="scroll-mt-6 lg:shrink-0">
+      <section id="projects" aria-labelledby="titulo-proyectos" className="scroll-mt-6 lg:shrink-0">
         <h2 id="titulo-proyectos" className="mb-6 text-4xl font-bold tracking-tight lg:sr-only">
           {dictionary.projects}
         </h2>

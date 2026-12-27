@@ -45,7 +45,7 @@ export function GalleryWall({ label, previousLabel, nextLabel, children }: Galle
         role="region"
         aria-label={label}
         tabIndex={0}
-        className="wall relative flex flex-col gap-16 px-5 pt-10 pb-16 -outline-offset-4 sm:px-16 lg:scroll-pl-16 lg:flex-row lg:gap-16 lg:overflow-x-auto lg:[scrollbar-width:thin] lg:pt-8 lg:pb-6"
+        className="wall relative flex flex-col gap-16 px-5 pt-10 pb-16 -outline-offset-4 sm:px-16 lg:scroll-pl-16 lg:flex-row lg:gap-16 lg:overflow-x-auto lg:[scrollbar-width:thin] lg:pt-4 lg:pb-4"
       >
         {children}
       </div>

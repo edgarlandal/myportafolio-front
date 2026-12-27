@@ -9,7 +9,7 @@ type ProjectWorkProps = {
 
 export function ProjectWork({ project, locale }: ProjectWorkProps) {
   return (
-    <li className="group flex flex-col gap-6 lg:w-122 lg:shrink-0 lg:first:w-148">
+    <li className="group flex flex-col gap-6 lg:w-122 lg:gap-4 lg:shrink-0 lg:first:w-148">
       <div className="flex items-center lg:h-[clamp(20rem,42svh,28rem)]">
         <div className="frame aspect-4/3 w-full border-[14px] border-ink bg-paper p-4 shadow-frame sm:p-6 lg:aspect-auto lg:p-4 lg:group-first:p-6 lg:h-[82%] lg:group-first:h-full">
           <ProjectArtwork artwork={project.artwork} locale={locale} />
@@ -19,7 +19,7 @@ export function ProjectWork({ project, locale }: ProjectWorkProps) {
         <h3 className="text-2xl font-bold">{project.title[locale]}</h3>
         <p className="mt-1 text-lg leading-snug">{project.summary[locale]}</p>
         <p className="mt-2 text-ink-soft">
-          {project.company}, {project.period}
+          {project.origin[locale]}, {project.period}
           {project.stack.length > 0 && <span className="block">{project.stack.join(", ")}</span>}
         </p>
         {project.links.length > 0 && (

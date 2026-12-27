@@ -15,7 +15,7 @@ type AboutProps = {
 export function About({ bio, experience, skills, education, locale, dictionary }: AboutProps) {
   return (
     <section
-      id="sobre-mi"
+      id="about"
       aria-labelledby="titulo-sobre-mi"
       className="bg-room px-5 py-20 sm:px-16 lg:py-32"
     >
@@ -58,7 +58,7 @@ export function About({ bio, experience, skills, education, locale, dictionary }
             {education.map((degree) => (
               <li key={degree.title.es} className="border-b border-floor py-4 text-lg">
                 <h4 className="text-xl font-bold">{degree.title[locale]}</h4>
-                <p className="mt-1">{degree.school}</p>
+                <p className="mt-1">{degree.school[locale]}</p>
                 <p className="text-ink-soft">{degree.period}</p>
               </li>
             ))}

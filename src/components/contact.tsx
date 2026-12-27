@@ -10,7 +10,7 @@ type ContactProps = {
 export function Contact({ email, links, cvHref, dictionary }: ContactProps) {
   return (
     <footer
-      id="contacto"
+      id="contact"
       aria-labelledby="titulo-contacto"
       className="bg-accent px-5 [&_a]:outline-paper py-20 text-paper selection:bg-paper selection:text-accent sm:px-16 lg:py-28"
     >

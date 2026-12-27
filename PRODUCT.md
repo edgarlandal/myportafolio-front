@@ -24,8 +24,10 @@ Portafolio de Software Engineer, en una sola página. Abarca ingeniería de soft
 ## Evidence on Hand
 
 - El CV del dueño es la fuente de `src/data/profile.ts` y `src/data/projects.ts`: experiencia, métricas, tecnologías y estudios.
-- Los tres trabajos de la galería salen de su experiencia laboral. No hay capturas, repositorios ni enlaces de ellos.
-- Pendientes: proyectos con enlace o capturas, y un CV en PDF sin teléfono para ofrecer su descarga.
+- Proyectos principales: Jireh CRM (backend público; el frontend aún no está subido), Job List y My Wallet (repositorios públicos).
+- Aún no están en el código, y se publican como "en desarrollo": presupuestos y facturas (Jireh CRM), agenda de entrevistas y reporte semanal (Job List), avisos por correo (My Wallet).
+- Los otros tres trabajos de la galería salen de su experiencia laboral, sin capturas ni enlaces.
+- Pendientes: capturas de los proyectos, y un CV en PDF sin teléfono para ofrecer su descarga.
 - No hay testimonios. No inventarlos.
 
 ## Product Principles

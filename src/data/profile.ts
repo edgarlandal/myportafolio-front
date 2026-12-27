@@ -14,7 +14,7 @@ export type SkillGroup = {
 
 export type Education = {
   title: Localized;
-  school: string;
+  school: Localized;
   period: string;
 };
 
@@ -157,17 +157,26 @@ export const profile: Profile = {
   education: [
     {
       title: { es: "Ingeniería en Computación", en: "B.S. in Computer Engineering" },
-      school: "Universidad Autónoma de Baja California",
+      school: {
+        es: "Universidad Autónoma de Baja California",
+        en: "Autonomous University of Baja California (UABC)",
+      },
       period: "2018 – 2023",
     },
     {
       title: { es: "Certificado Full-Stack Web", en: "Full-Stack Web Certificate" },
-      school: "San Diego Global Knowledge University",
+      school: {
+        es: "San Diego Global Knowledge University",
+        en: "San Diego Global Knowledge University",
+      },
       period: "2023",
     },
     {
       title: { es: "Técnico en Programación", en: "Technical Programmer" },
-      school: "Colegio de Estudios Científicos y Tecnológicos de Baja California",
+      school: {
+        es: "Colegio de Estudios Científicos y Tecnológicos de Baja California",
+        en: "College of Scientific and Technological Studies of Baja California (CECyTE)",
+      },
       period: "2015 – 2018",
     },
   ],

@@ -18,7 +18,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
   return (
     <>
       <SiteHeader name={profile.name} locale={lang} dictionary={dictionary} />
-      <main id="contenido">
+      <main id="content">
         <Gallery
           name={profile.name}
           role={profile.role}
